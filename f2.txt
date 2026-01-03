@@ -1,2 +1,6 @@
+<<<<<<< HEAD
  hkufhsfks 
 hello
+=======
+this is masterhello
+>>>>>>> master

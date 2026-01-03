@@ -1,2 +1,6 @@
+<<<<<<< HEAD
 my name 
 hello
+=======
+this is commithello
+>>>>>>> master
