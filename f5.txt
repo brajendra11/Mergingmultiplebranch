@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 featyure 1 this is master hello
+=======
+this is masterthis is master hello
+>>>>>>> master
